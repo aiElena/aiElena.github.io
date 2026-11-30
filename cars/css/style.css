@@ -236,3 +236,52 @@ body {
 .car-loader-detail.wheel2 {
   left: 82px;
 }
+/* Исправление карточек в мобильной версии */
+@media screen and (max-width: 767px) {
+  .cars .car .car-details {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .cars .car .car-action {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cars .car .car-action ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 0;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .cars .car .white-button {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+  }
+}
+/* Главная кнопка в мобильной версии */
+@media screen and (max-width: 767px) {
+  .main .main-info {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .main #main-action-button {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 10px;
+    padding-right: 10px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 18px;
+  }
+}
