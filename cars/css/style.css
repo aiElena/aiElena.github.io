@@ -237,7 +237,7 @@ body {
   left: 82px;
 }
 /* Исправление карточек в мобильной версии */
-@media screen and (max-width: 767px) {
+@media screen and (max-width: 1225px) {
   .cars .car .car-details {
     margin: 0;
     padding: 0;
