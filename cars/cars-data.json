@@ -1,0 +1,115 @@
+
+[
+  {
+    "brand": "Lamborghini",
+    "title": "Lamborghini Huracan Spyder",
+    "image": "images/catalog/lamborghini-huracan.jpg",
+    "text": "Яркий спортивный автомобиль с открытым верхом и мощным двигателем V10.",
+    "prices": [1200, 1100, 1000]
+  },
+  {
+    "brand": "Lamborghini",
+    "title": "Lamborghini Urus",
+    "image": "images/catalog/lamborghini-urus.jpg",
+    "text": "Роскошный спортивный внедорожник с впечатляющей динамикой.",
+    "prices": [1100, 1000, 900]
+  },
+  {
+    "brand": "Ferrari",
+    "title": "Ferrari F8 Tributo",
+    "image": "images/catalog/ferrari-f8.jpg",
+    "text": "Итальянский суперкар с эффектным дизайном и высокой производительностью.",
+    "prices": [1300, 1200, 1100]
+  },
+  {
+    "brand": "Ferrari",
+    "title": "Ferrari Roma",
+    "image": "images/catalog/ferrari-roma.jpg",
+    "text": "Элегантное спортивное купе премиум-класса.",
+    "prices": [1100, 1000, 900]
+  },
+  {
+    "brand": "Porsche",
+    "title": "Porsche 911 Turbo S",
+    "image": "images/catalog/porsche-911.jpg",
+    "text": "Легендарный спортивный автомобиль с превосходной управляемостью.",
+    "prices": [850, 750, 650]
+  },
+  {
+    "brand": "Porsche",
+    "title": "Porsche Taycan",
+    "image": "images/catalog/porsche-taycan.jpg",
+    "text": "Современный электрический спорткар с премиальным интерьером.",
+    "prices": [650, 550, 450]
+  },
+  {
+    "brand": "BMW",
+    "title": "BMW M5",
+    "image": "images/catalog/bmw-m5.jpg",
+    "text": "Мощный спортивный седан, сочетающий комфорт и динамику.",
+    "prices": [500, 450, 400]
+  },
+  {
+    "brand": "BMW",
+    "title": "BMW M4 Competition",
+    "image": "images/catalog/bmw-m4.jpg",
+    "text": "Спортивное купе с выразительным дизайном.",
+    "prices": [450, 400, 350]
+  },
+  {
+    "brand": "Mercedes",
+    "title": "Mercedes-AMG GT",
+    "image": "images/catalog/mercedes-gt.jpg",
+    "text": "Роскошный спортивный автомобиль с ярким характером.",
+    "prices": [750, 650, 550]
+  },
+  {
+    "brand": "Mercedes",
+    "title": "Mercedes-Benz G63 AMG",
+    "image": "images/catalog/mercedes-g63.jpg",
+    "text": "Премиальный внедорожник с узнаваемым дизайном.",
+    "prices": [800, 700, 600]
+  },
+  {
+    "brand": "Chevrolet",
+    "title": "Chevrolet Corvette C8",
+    "image": "images/catalog/chevrolet-corvette.jpg",
+    "text": "Американский спорткар с эффектным силуэтом.",
+    "prices": [600, 550, 500]
+  },
+  {
+    "brand": "Chevrolet",
+    "title": "Chevrolet Camaro",
+    "image": "images/catalog/chevrolet-camaro.jpg",
+    "text": "Мощный автомобиль в классическом американском стиле.",
+    "prices": [350, 300, 250]
+  },
+  {
+    "brand": "Audi",
+    "title": "Audi R8",
+    "image": "images/catalog/audi-r8.jpg",
+    "text": "Спортивный автомобиль с двигателем V10 и премиальным интерьером.",
+    "prices": [800, 700, 600]
+  },
+  {
+    "brand": "Audi",
+    "title": "Audi RS7",
+    "image": "images/catalog/audi-rs7.jpg",
+    "text": "Элегантный и динамичный спортивный автомобиль.",
+    "prices": [550, 500, 450]
+  },
+  {
+    "brand": "Ford",
+    "title": "Ford Mustang GT",
+    "image": "images/catalog/ford-mustang.jpg",
+    "text": "Легендарный американский автомобиль с двигателем V8.",
+    "prices": [350, 300, 250]
+  },
+  {
+    "brand": "Ford",
+    "title": "Ford Mustang Shelby GT500",
+    "image": "images/catalog/ford-shelby.jpg",
+    "text": "Высокопроизводительный спортивный автомобиль с агрессивным дизайном.",
+    "prices": [550, 500, 450]
+  }
+]
