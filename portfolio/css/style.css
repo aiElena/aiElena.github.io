@@ -374,3 +374,61 @@ h1 strong {
 h2 {
   font-size: clamp(36px, 4.5vw, 65px);
 }
+
+/* 13. Вибрані роботи та кнопка галереї */
+.work {
+  column-gap: 55px;
+  row-gap: 35px;
+}
+
+.work > p {
+  grid-column: 1;
+  grid-row: 1 / 5;
+  margin-top: 0;
+}
+
+.work .project {
+  grid-column: 2;
+}
+
+.all-works {
+  grid-column: 2;
+  justify-self: start;
+  display: inline-block;
+  padding: 14px 26px;
+  border: 1px solid #e88b70;
+  border-radius: 4px;
+  color: #f0a18a;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.all-works:hover {
+  background: #e88b70;
+  color: #091321;
+  text-shadow: none;
+  transform: translateY(-3px);
+}
+
+/* Адаптивність блоку робіт */
+@media (max-width: 650px) {
+  .work {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .work > p {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .work .project,
+  .all-works {
+    grid-column: 1;
+  }
+
+  .all-works {
+    justify-self: center;
+    text-align: center;
+  }
+}
