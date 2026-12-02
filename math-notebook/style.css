@@ -1,0 +1,41 @@
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:#98592f url(desk.webp) center/cover fixed;color:#492710;font-family:Georgia,serif}main{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 12px;gap:16px}#book{width:min(540px,90vw);height:clamp(510px,78dvh,740px);position:relative;perspective:1800px;background:#733519;border:9px solid #713415;border-radius:20px;box-shadow:0 12px 30px #32160899, inset 0 0 0 2px #d9a14e}#cover,#turn,.paper{position:absolute;inset:0;border-radius:9px;transform-origin:left center}#cover{padding:0;border:0;background:none;z-index:4;transition:transform 1s ease,opacity .3s .7s;overflow:hidden}#cover img{width:100%;height:100%;object-fit:fill;display:block}#cover.open{transform:rotateY(-175deg);opacity:0;pointer-events:none}.paper,#turn{background:linear-gradient(90deg,#d9b980,#fff0ce 8%,#fff8e7 55%,#f3d9a4);padding:clamp(22px,5vw,42px);box-shadow:inset 0 0 0 5px #e5c18a,inset 0 0 0 7px #b88b48;overflow:auto}.paper{display:flex;flex-direction:column;justify-content:center;gap:12px}#turn{display:none;z-index:3;pointer-events:none;backface-visibility:hidden}#turn.flipping{display:flex;flex-direction:column;justify-content:center;gap:12px;animation:flip .85s ease-in-out forwards}@keyframes flip{0%{transform:rotateY(0);filter:brightness(1)}45%{transform:rotateY(-65deg) skewY(-3deg);filter:brightness(.8)}100%{transform:rotateY(-175deg);opacity:0}}h1,h2,p{margin:0;text-align:center}h1{font-size:clamp(25px,5vw,36px)}h2{font-size:clamp(19px,4vw,25px)}button{font:600 17px system-ui;cursor:pointer;border:1px solid #a66e35;border-radius:12px;padding:12px 16px;background:linear-gradient(#fff2d2,#e8bd77);color:#492710;min-height:44px}button:disabled{opacity:.45;cursor:default}button:focus-visible{outline:3px solid #a35abd;outline-offset:2px}nav{display:flex;gap:12px}nav button,.primary,.chosen{background:linear-gradient(#833c8d,#48144f);color:white;border-color:#4b2055}.grades{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.answers{display:grid;gap:8px}.answers button{text-align:left;background:#fff7e4}.answers button.chosen{background:#703179;color:white}.topic{color:#815328;font:14px system-ui;text-align:center}.progress{height:7px;background:#dfc9a4;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;background:#783583}.frac{display:inline-flex;vertical-align:middle;flex-direction:column;text-align:center;line-height:1.1}.frac b{border-bottom:1px solid}.review{font:15px system-ui;line-height:1.5;overflow:auto} [hidden]{display:none!important}@media(max-width:600px){main{padding:10px;gap:10px}#book{width:94vw;height:clamp(490px,79dvh,650px)}.paper,#turn{padding:23px}button{font-size:15px;padding:9px 12px}}@media(prefers-reduced-motion:reduce){#cover{transition:none}#turn.flipping{animation-duration:.01s}}
+
+/* Постоянный открытый разворот */
+#book{transition:width .85s ease; width:min(540px,90vw);isolation:isolate}
+#left-page,#rings{display:none}
+#book.opened{width:min(1080px,94vw)}
+#book.opened #left-page{display:block;position:absolute;inset:0 50% 0 0;border-radius:12px 4px 4px 12px;background:linear-gradient(90deg,#f3d9a4,#fff8e7 45%,#fff0ce 90%,#d9b980);box-shadow:inset 0 0 0 5px #e5c18a,inset 0 0 0 7px #b88b48, inset -10px 0 18px #93612e44}
+#book.opened #page,#book.opened #turn,#book.opened #cover{left:50%;right:0}
+#book.opened #rings{display:flex;position:absolute;z-index:5;left:50%;top:5%;bottom:5%;width:36px;transform:translateX(-50%);flex-direction:column;justify-content:space-between;pointer-events:none}
+#rings i{height:12px;border-radius:50%;border:3px solid #b87b21;background:linear-gradient(#69400e,#fce6a0 35%,#c78b28 60%,#67400d);box-shadow:0 2px 3px #43240e88}
+#book.opened .paper,#book.opened #turn{padding:clamp(20px,3vw,42px)}
+@media(max-width:600px){#book.opened{width:96vw;height:max(540px,80dvh)}#book.opened #left-page{right:76%}#book.opened #page,#book.opened #turn,#book.opened #cover{left:24%}#book.opened #rings{left:24%;width:22px}#rings i{height:9px}#book.opened .paper,#book.opened #turn{padding:18px 13px 18px 18px;justify-content:safe center}h1{font-size:24px}h2{font-size:18px}.grades{gap:5px}.grades button{padding:7px 3px;font-size:13px}}
+
+.review{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 12px;min-height:0}.review p{text-align:left}.review strong,.review strong .frac span{font-weight:700}
+
+/* Fixed-size spread. Only the cover rotates; no opacity or layout animation. */
+#book,#book.opened{width:min(1080px,94vw);height:clamp(510px,78dvh,740px);transition:none;background:transparent;border-color:transparent;box-shadow:none;isolation:auto;--spine:50%;--shift:25%}
+#book #page,#book #turn,#book #cover{left:var(--spine);right:0}
+#book #cover{transform:none;overflow:visible;transition:none;opacity:1;box-shadow:none;background:none;transform-style:preserve-3d;backface-visibility:visible}
+#book:not(.opened) #cover{left:25%;right:25%}
+#book:not(.opened) #page{visibility:hidden}
+#cover img,#cover .reverse{position:absolute;inset:0;width:100%;height:100%;border-radius:9px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+#cover img{background:#713415;box-shadow:0 10px 24px #32160888}
+#cover .reverse{display:block;background:linear-gradient(90deg,#d9b980,#fff0ce 10%,#fff8e7 60%,#f3d9a4);box-shadow:inset 0 0 0 5px #e5c18a,inset 0 0 0 7px #b88b48;transform:rotateY(180deg)}
+#book.opened{background:#733519;border-color:#713415;box-shadow:0 12px 30px #32160899}
+#book.opening #cover{animation:open-leaf 1.25s ease-in-out both;z-index:6}
+#book.opening #left-page{visibility:hidden}
+#book.opening{animation:spread-in 1.25s ease-in-out both}
+@keyframes spread-in{0%{transform:translateX(-25%);background:transparent;border-color:transparent;box-shadow:none}100%{transform:translateX(0)}}
+@keyframes open-leaf{0%{transform:rotateY(0)}100%{transform:rotateY(-180deg)}}
+@media(max-width:600px){#book,#book.opened{width:96vw;height:max(540px,80dvh);--spine:24%}#book:not(.opened) #cover{left:12%;right:12%}#book.opening{animation:mobile-spread 1.25s ease-in-out both}#book.opening #cover{animation:mobile-leaf 1.25s ease-in-out both}@keyframes mobile-spread{from{transform:translateX(-12%);background:transparent;border-color:transparent;box-shadow:none}to{transform:translateX(0)}}@keyframes mobile-leaf{from{transform:rotateY(0)}to{transform:rotateY(-180deg) scaleX(.315789)}}}
+@media(prefers-reduced-motion:reduce){#book.opening,#book.opening #cover{animation-duration:.01s}}
+
+/* Keep the hinge and right-hand page fixed before, during and after opening. */
+#book:not(.opened) #cover{left:var(--spine);right:0}
+#book.opening{animation:none;transform:none}
+@media(max-width:600px){#book:not(.opened) #cover{left:var(--spine);right:0}#book.opening{animation:none;transform:none}}
+
+.review .correct-answer{color:#176b32}.review .wrong-answer{color:#b42318}
+
+.radical{font-size:1em;color:inherit;vertical-align:baseline;}
