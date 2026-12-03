@@ -87,11 +87,11 @@ main {
 }
 
 .sunset {
-  background-image: url("../img/sunset.jpg");
+  background-image: url("../img/sunset.webp");
 }
 
 .night {
-  background-image: url("../img/night.jpg");
+  background-image: url("../img/night.webp");
   opacity: var(--night-progress, 0);
 }
 
@@ -102,11 +102,11 @@ main {
   background:
     linear-gradient(
       90deg,
-      rgba(5, 12, 23, 0.76),
-      rgba(5, 12, 23, 0.24) 65%,
-      rgba(5, 12, 23, 0.12)
+      rgba(5, 12, 23, 0.45),
+      rgba(5, 12, 23, 0.1) 65%,
+      rgba(5, 12, 23, 0.02)
     ),
-    linear-gradient(0deg, rgba(5, 12, 23, 0.24), transparent 45%);
+    linear-gradient(0deg, rgba(5, 12, 23, 0.12), transparent 45%);
 }
 
 /* 4. Головний екран та типографіка */
