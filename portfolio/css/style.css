@@ -329,11 +329,11 @@ footer {
   }
 
   .city-frame {
-    background-position: 60% center;
+    background-position: 75% center;
   }
 
   .page-background::after {
-    background: rgba(5, 12, 23, 0.58);
+    background: rgba(5, 12, 23, 0.25);
   }
 }
 
