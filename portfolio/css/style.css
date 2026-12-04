@@ -67,15 +67,13 @@ main {
   isolation: isolate;
   overflow: clip;
 }
-
 .page-background {
   position: fixed;
-  inset: -6vh -3vw;
+  inset: 0;
   z-index: -1;
   pointer-events: none;
+  overflow: hidden;
   background: #091321;
-  transform: translate3d(0, var(--background-offset, 0px), 0);
-  will-change: transform;
 }
 
 .city-frame {
@@ -88,17 +86,26 @@ main {
 
 .sunset {
   background-image: url("../img/sunset.webp");
+  z-index: 0;
+}
+
+.twilight {
+  background-image: url("../img/twilight.webp");
+  opacity: var(--twilight-progress, 0);
+  z-index: 1;
 }
 
 .night {
   background-image: url("../img/night.webp");
   opacity: var(--night-progress, 0);
+  z-index: 2;
 }
 
 .page-background::after {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 3;
   background:
     linear-gradient(
       90deg,
@@ -108,7 +115,6 @@ main {
     ),
     linear-gradient(0deg, rgba(5, 12, 23, 0.12), transparent 45%);
 }
-
 /* 4. Головний екран та типографіка */
 .hero {
   position: relative;
