@@ -166,3 +166,21 @@
     transform: none !important;
   }
 }
+/* 12. Шапка сторінки робіт */
+.works-page header {
+  position: relative;
+}
+
+.works-page header > span {
+  display: block;
+}
+
+@media (max-width: 600px) {
+  .works-page header {
+    gap: 15px;
+  }
+
+  .works-page header .back-link {
+    font-size: 13px;
+  }
+}
